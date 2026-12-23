@@ -82,10 +82,11 @@ models/      pull_models.sh
 docs/        architecture decisions
 ```
 
-> **Heads-up about `src/`, `index.html`, `package.json`, `vite.config.ts`, `metadata.json`:**
-> those are a leftover browser prototype from the first sketch of the idea. It is not part of
-> the product, it is not maintained, and it depends on a cloud AI SDK — the exact opposite of
-> what this app is about. Ignore it; the real app is `daemon/` + `frontend/`.
+> **Where the old browser prototype went:** it used to sit in `src/` with its own
+> `package.json` and `vite.config.ts` — a React + Gemini sketch from before the daemon
+> existed, i.e. the exact opposite of the premise here. It now lives in
+> [Peter-Pix/downloads-folder-brain-prototype](https://github.com/Peter-Pix/downloads-folder-brain-prototype),
+> archived and unmaintained. This repo contains only the product: `daemon/` + `frontend/`.
 
 ## Limitations
 
